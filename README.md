@@ -56,6 +56,11 @@ a comment; anything destructive is marked **⚠**.
 | [15-terraform.md](15-terraform.md) | Terraform / OpenTofu: plan, apply, state |
 | [16-ansible.md](16-ansible.md) | Ansible: inventories, playbooks, vault |
 
+### Cloud
+| File | Tool |
+|---|---|
+| [33-aws-cli.md](33-aws-cli.md) | AWS CLI v2: SSO, IAM, EC2, S3, ECR/ECS/EKS, logs, secrets, cost |
+
 ### DevSecOps: security in the pipeline
 | File | Tool | Pipeline stage |
 |---|---|---|
